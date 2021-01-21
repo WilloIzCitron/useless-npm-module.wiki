@@ -1,1 +1,1 @@
-Lisence Under MIT License
+Lisence Under MIT License, dont copypaste and stealing our materials
