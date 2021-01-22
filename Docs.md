@@ -2,7 +2,7 @@
 
 Welcome to useless-npm-module docs!
 
-## textgen(query String, String)
+## textgen(query String, ctx String)
 
 its a list of textgen
 
